@@ -1,7 +1,7 @@
 # lambda_function.py
 
 def lambda_handler(event, context):
-    print("testinf  V2")
+    print("testinf  V300")
     name = event.get("name", "User")
 
     return {
